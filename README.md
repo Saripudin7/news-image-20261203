@@ -1,8 +1,8 @@
 # news-image-20261203 — The World in One Day
 
-[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/c/news-image-20261203)
-[![make.fun rank](https://make.fun/badge/news-image-20261203/rank.svg)](https://make.fun/c/news-image-20261203)
-[![make.fun reward](https://make.fun/badge/news-image-20261203/reward.svg)](https://make.fun/c/news-image-20261203)
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/Saripudin7/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/Saripudin7/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
 An infographic that sums up the world's news of **Thursday 3 December 2026**
 in a single 1024×1024 image: six stories across regions and fields, plus a
